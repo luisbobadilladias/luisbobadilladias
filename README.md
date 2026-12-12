@@ -1,9 +1,7 @@
-### Data Platform Engineer · AWS Lakehouse, Data Contracts & Governance
+### Senior Data Engineer · AWS, Glue (PySpark), Airflow, Redshift
 
-6+ years in software and data engineering, the last 4 in banking and fintech.
-At Plub I designed and built a multi-domain AWS lakehouse from scratch: 13 sources,
-74 contract-generated Airflow pipelines, 258 dbt tests on Iceberg, serverless for under $900/month.
+I'm a Senior Data Engineer based out of Asunción, Paraguay. At Plub I built and run our AWS lakehouse (S3, Glue, Athena, Lake Formation) with dbt and Airflow. Before that I worked on data platforms at itti and Itaú.
 
-**Stack:** AWS (S3, Glue, Athena, Lake Formation, Lambda, ECS Fargate) · Apache Iceberg · dbt · Apache Airflow · Python · SQL · PySpark · Terraform · CDK · Docker
+Outside work I build small open projects to learn new tools, like a CDC lakehouse with Debezium and Iceberg, and I write about what I learn.
 
 **Contact:** [bobadillaluis.p@gmail.com](mailto:bobadillaluis.p@gmail.com) · [LinkedIn](https://www.linkedin.com/in/luisbobadilladias)
